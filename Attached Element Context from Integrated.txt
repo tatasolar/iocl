@@ -1,0 +1,69 @@
+Attached Element Context from Integrated Browser
+
+Element: div.w-11.h-11.rounded-full.border-2.border-[#F9A825].flex.items-center.justify-center.bg-white/10
+
+URL: https://lightcoral-woodcock-122367.hostingersite.com/
+
+HTML Path: div#root > div.min-h-screen.bg-slate-50.flex.flex-col.font-sans.text-slate-800 > footer.w-full.bg-slate-900.text-white.mt-16.relative > div.container.mx-auto.px-4.py-10 > div.grid.grid-cols-1.md:grid-cols-3.gap-8.mb-8 > div > div.flex.items-center.gap-3.mb-4 > div.w-11.h-11.rounded-full.border-2.border-[#F9A825].flex.items-center.justify-center.bg-white/10
+
+Outer HTML:
+```html
+<div class="w-11 h-11 rounded-full border-2 border-[#F9A825] flex items-center justify-center bg-white/10"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-fuel w-5 h-5 text-[#F9A825]" aria-hidden="true"><path d="M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 4 0v-6.998a2 2 0 0 0-.59-1.42L18 5"></path><path d="M14 21V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v16"></path><path d="M2 21h13"></path><path d="M3 9h11"></path></svg></div>
+```
+
+Dimensions:
+- top: 149px
+- left: 16px
+- width: 44px
+- height: 44px
+
+CSS:
+```css
+*, :after, :before, ::backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }
+* { border-color:hsl(var(--border)) }
+.flex { display:flex }
+.h-11 { height:calc(var(--spacing) * 11) }
+.w-11 { width:calc(var(--spacing) * 11) }
+.items-center { align-items:center }
+.justify-center { justify-content:center }
+.rounded-full { border-radius:2147483647px }
+.border-2 { border-style:var(--tw-border-style);border-width:2px }
+.border-\[\#F9A825\] { border-color:#f9a825 }
+.bg-white\/10 { background-color:#ffffff1a }
+.bg-white\/10 { background-color:color-mix(in oklab,var(--color-white) 10%,transparent) }
+
+/* Inherited */
+.text-white { color:var(--color-white) }
+.font-sans { font-family:Inter,sans-serif }
+.text-slate-800 { color:var(--color-slate-800) }
+body { color:hsl(var(--foreground)); font-family:Inter,sans-serif }
+html, :host { tab-size:4; line-height:1.5; font-family:var(--default-font-family,-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"); font-feature-settings:var(--default-font-feature-settings,normal) }
+
+/* Resolved values */
+margin: 0px;
+padding: 0px;
+border-radius: 2.91778e+07px;
+border: 1.73913px solid rgb(249, 168, 37);
+align-items: center;
+background-color: oklab(0.999994 0.0000455678 0.0000200868 / 0.1);
+box-sizing: border-box;
+color: rgb(255, 255, 255);
+display: flex;
+font-family: Inter, sans-serif;
+font-feature-settings: normal;
+height: 43.9946px;
+justify-content: center;
+line-height: 24px;
+tab-size: 4;
+unicode-bidi: isolate /*UA*/;
+width: 43.9946px;
+
+/* CSS variables */
+--border: 214.3 31.8% 91.4%;
+--color-white: #fff;
+--default-font-family: "Inter", sans-serif;
+--color-slate-800: oklch(27.9% .041 260.031);
+--spacing: .25rem;
+--tw-border-style: solid;
+--foreground: 222.2 84% 4.9%;
+```
